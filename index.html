@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Sudhakaran's Chips — fresh, crunchy, classic chips made in small batches." />
+    <title>Sudhakaran's Chips</title>
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-row">
+        <a class="brand" href="#top" aria-label="Sudhakaran's Chips home">
+          <img class="brand-mark" src="assets/logo.svg" alt="" width="44" height="44" />
+          <div class="brand-text">
+            <div class="brand-name">Sudhakaran's Chips</div>
+            <div class="brand-tag">Fresh • Crunchy • Classic</div>
+          </div>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav-link" href="#menu">Menu</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#visit">Visit</a>
+          <a class="nav-cta" href="#order">Order</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Intro">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="kicker">Local chips store</p>
+            <h1>Hot batches, made the classic way.</h1>
+            <p class="lead">
+              From golden banana chips to crunchy tapioca and spicy mixtures—made in small batches for maximum freshness.
+            </p>
+
+            <div class="hero-badges" role="list" aria-label="Highlights">
+              <div class="badge" role="listitem">
+                <div class="badge-title">Fresh Today</div>
+                <div class="badge-sub" id="fresh-status">Loading…</div>
+              </div>
+              <div class="badge" role="listitem">
+                <div class="badge-title">Open Hours</div>
+                <div class="badge-sub" id="open-hours">8:00 AM – 8:00 PM (IST)</div>
+              </div>
+              <div class="badge" role="listitem">
+                <div class="badge-title">Made in Batches</div>
+                <div class="badge-sub">Small • Simple • Tasty</div>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a class="button primary" href="#menu">See Menu</a>
+              <a class="button" href="#visit">Find Us</a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <figure class="photo">
+              <img
+                src="assets/store.jpeg"
+                alt="Photo of Sudhakaran's Chips store counter with fresh chips"
+                loading="eager"
+                decoding="async"
+                referrerpolicy="no-referrer"
+                onerror="this.onerror=null; this.src='assets/store-placeholder.svg';"
+              />
+              <figcaption>You can replace <code>assets/store.jpeg</code> anytime with a newer store photo.</figcaption>
+            </figure>
+          </div>
+	        </div>
+	      </section>
+
+      <section class="section" id="menu" aria-label="Menu">
+        <div class="container">
+          <div class="section-head">
+            <h2>Menu</h2>
+            <p class="muted">Simple favorites that go with tea, travel, and everything in between.</p>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <h3>Banana Chips</h3>
+              <p>Thin-sliced, crisp, and lightly salted.</p>
+              <ul class="meta">
+                <li>Classic / Salted</li>
+                <li>Best-seller</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Tapioca Chips</h3>
+              <p>Extra crunch with a clean, starchy bite.</p>
+              <ul class="meta">
+                <li>Spicy / Mild</li>
+                <li>Super crunchy</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Potato Chips</h3>
+              <p>Golden, crisp, and crowd-friendly.</p>
+              <ul class="meta">
+                <li>Salted</li>
+                <li>Family pack</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Mixtures & Snacks</h3>
+              <p>Spicy mixtures, murukku, and seasonal specials.</p>
+              <ul class="meta">
+                <li>Ask for today’s batch</li>
+                <li>Great with tea</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="price-box" role="note" aria-label="Sample price list">
+            <div class="price-head">
+              <h3>Sample Prices</h3>
+              <p class="muted">Update these anytime in <code>index.html</code> to match your store.</p>
+            </div>
+            <div class="price-grid">
+              <div class="price-row"><span>Banana chips (250g)</span><span>₹80</span></div>
+              <div class="price-row"><span>Tapioca chips (250g)</span><span>₹70</span></div>
+              <div class="price-row"><span>Potato chips (250g)</span><span>₹75</span></div>
+              <div class="price-row"><span>Mixture (200g)</span><span>₹60</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="about" aria-label="About">
+        <div class="container about-grid">
+          <div>
+            <h2>About Sudhakaran's Chips</h2>
+            <p>
+              A neighborhood chips counter focused on freshness: clean oil, steady heat, and quick packing—so every bite
+              stays light and crunchy.
+            </p>
+
+            <div class="checklist" role="list" aria-label="What we focus on">
+              <div class="check" role="listitem">
+                <div class="check-title">Fresh batches</div>
+                <div class="muted">Fried in small runs throughout the day.</div>
+              </div>
+              <div class="check" role="listitem">
+                <div class="check-title">Classic taste</div>
+                <div class="muted">Simple seasoning that lets the crunch shine.</div>
+              </div>
+              <div class="check" role="listitem">
+                <div class="check-title">Quick packing</div>
+                <div class="muted">Packed fast to keep it crisp for longer.</div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="note" aria-label="Today’s tip">
+            <h3>Today’s Tip</h3>
+            <p class="muted">
+              For peak crunch: store chips in an airtight container and keep them away from steam and sunlight.
+            </p>
+            <div class="divider" role="presentation"></div>
+            <p class="muted small">For bulk orders, call ahead so we can keep it ready for quick pickup.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="visit" aria-label="Visit">
+        <div class="container visit-grid">
+          <div>
+            <h2>Visit</h2>
+            <p class="muted">
+              Find us in South Chittoor, Ernakulam (Kochi). Use the button below to open directions in Google Maps.
+            </p>
+
+            <div class="visit-cards">
+              <div class="mini-card">
+                <div class="mini-title">Address</div>
+                <p class="mini-body">
+                  South Chittoor, Ernakulam<br />
+                  Kochi, Kerala 682027
+                </p>
+              </div>
+              <div class="mini-card">
+                <div class="mini-title">Hours</div>
+                <p class="mini-body" id="hours-text">Every day: 8:00 AM – 8:00 PM (IST)</p>
+                <p class="mini-sub" id="open-now">Checking…</p>
+              </div>
+              <div class="mini-card">
+                <div class="mini-title">Contact</div>
+                <p class="mini-body">
+                  Phone: <a href="tel:+916238437104">+91 62384 37104</a><br />
+                  WhatsApp: <a href="#order">+91 62384 37104</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="visit-actions">
+              <a
+                class="button"
+                href="https://www.google.com/maps/search/?api=1&query=South%20Chittoor%2C%20Ernakulam%2C%20Kochi%2C%20Kerala%20682027"
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                Open Maps
+              </a>
+              <a class="button" href="#order">Quick Order</a>
+            </div>
+          </div>
+
+          <div class="map-shell" aria-label="Map">
+            <div class="map">
+              <iframe
+                class="map-frame"
+                title="Sudhakaran's Chips location on Google Maps"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://www.google.com/maps?q=South%20Chittoor%2C%20Ernakulam%2C%20Kochi%2C%20Kerala%20682027&output=embed"
+              ></iframe>
+              <div class="map-overlay" aria-hidden="true">
+                <div class="map-badge">Map</div>
+              </div>
+            </div>
+            <p class="muted small map-note">
+              If the map doesn’t load, use the <a href="https://www.google.com/maps/search/?api=1&query=South%20Chittoor%2C%20Ernakulam%2C%20Kochi%2C%20Kerala%20682027" target="_blank" rel="noreferrer noopener">Open Maps</a> button.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="order" aria-label="Order">
+        <div class="container order-grid">
+          <div>
+            <h2>Quick Order</h2>
+            <p class="muted">
+              Use WhatsApp for fast pickup at <a href="tel:+916238437104">+91 62384 37104</a>.
+            </p>
+          </div>
+
+          <form class="order" id="order-form">
+            <label class="field">
+              <span>Your Name</span>
+              <input name="name" autocomplete="name" placeholder="e.g., Anu" required />
+            </label>
+            <label class="field">
+              <span>Items</span>
+              <input name="items" placeholder="e.g., Banana chips 2 × 250g" required />
+            </label>
+            <label class="field">
+              <span>Pickup Time</span>
+              <input name="time" placeholder="e.g., 5:30 PM" />
+            </label>
+            <label class="field">
+              <span>Notes (optional)</span>
+              <textarea name="notes" rows="3" placeholder="Spicy / mild, extra crisp, etc."></textarea>
+            </label>
+            <button class="button primary" type="submit">Send on WhatsApp</button>
+            <p class="muted small" id="order-hint">No payment collected on this website.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-row">
+        <div class="footer-left">
+          <img class="footer-mark" src="assets/logo.svg" alt="" width="36" height="36" />
+          <div>
+            <div class="footer-name">Sudhakaran's Chips</div>
+            <div class="muted small">Classic crunch, made fresh.</div>
+          </div>
+        </div>
+        <div class="footer-right">
+          <a href="#top">Back to top</a>
+          <span class="muted small">© <span id="year"></span></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
