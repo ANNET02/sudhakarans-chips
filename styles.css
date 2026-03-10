@@ -56,6 +56,7 @@ body{
   justify-content:space-between;
   padding:12px 0;
   gap:14px;
+  flex-wrap:wrap;
 }
 
 .brand{
@@ -64,7 +65,8 @@ body{
   gap:12px;
   color:inherit;
   text-decoration:none;
-  min-width:240px;
+  min-width:220px;
+  flex:1 1 260px;
 }
 .brand-mark{display:block}
 .brand-text{display:flex; flex-direction:column}
@@ -81,7 +83,9 @@ body{
   gap:10px;
   flex-wrap:wrap;
   justify-content:flex-end;
+  flex:1 1 320px;
 }
+.nav-link, .nav-cta{white-space:nowrap}
 .nav-link{
   color:var(--ink);
   text-decoration:none;
@@ -106,7 +110,7 @@ body{
   display:grid;
   grid-template-columns: 1.12fr .88fr;
   gap:26px;
-  align-items:center;
+  align-items:start;
 }
 .kicker{
   display:inline-flex;
@@ -187,7 +191,16 @@ h1{
 
 .section{padding:54px 0}
 .section.alt{background:linear-gradient(0deg, var(--bg-2), var(--bg))}
-.section-head{display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin-bottom:18px}
+.section-head{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:flex-start;
+  gap:8px;
+  margin-bottom:18px;
+  max-width: 760px;
+}
+.section-head p{margin:0}
 h2{
   font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
   font-size:34px;
@@ -230,11 +243,13 @@ h2{
 }
 .price-head{
   display:flex;
-  align-items:flex-end;
-  justify-content:space-between;
-  gap:12px;
+  flex-direction:column;
+  align-items:flex-start;
+  justify-content:flex-start;
+  gap:8px;
   flex-wrap:wrap;
 }
+.price-head p{margin:0}
 .price-head h3{margin:0}
 .price-grid{
   margin-top:10px;
@@ -431,11 +446,16 @@ input:focus, textarea:focus{
 @media (max-width: 980px){
   .hero-grid{grid-template-columns:1fr; align-items:start}
   .hero-badges{grid-template-columns:1fr; max-width:520px}
-  .cards{grid-template-columns: repeat(2, minmax(0,1fr))}
   .about-grid{grid-template-columns:1fr}
   .visit-grid{grid-template-columns:1fr}
   .visit-cards{grid-template-columns:1fr}
   .order-grid{grid-template-columns:1fr}
+}
+
+@media (max-width: 640px){
+  .container{width:calc(100% - 28px)}
+  .hero{padding:34px 0 10px}
+  .cards{grid-template-columns: 1fr}
 }
 
 @media (prefers-reduced-motion: reduce){
