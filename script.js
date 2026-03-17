@@ -1,6 +1,6 @@
 const HOURS = {
-  open: { hour: 8, minute: 0 },
-  close: { hour: 20, minute: 0 },
+  open: { hour: 12, minute: 0 },
+  close: { hour: 21, minute: 30 },
 };
 
 const STORE_TIME_ZONE = "Asia/Kolkata";
